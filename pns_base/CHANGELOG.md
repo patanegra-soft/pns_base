@@ -2,6 +2,10 @@
 
 What changes for people who use this module, one section per published version, newest first. The heading is the git tag.
 
+## owl1-1.2.76_owl2-1.2.94_owl3-1.2.94 (2026-12-10)
+
+- Odoo 14 to 16: scheduled actions of PNS modules keep repeating, as on Odoo 17 and later. Before, one written without a run count ran once and switched itself off. Updating the module turns those back on.
+
 ## owl1-1.2.74_owl2-1.2.92_owl3-1.2.92 (2026-11-19)
 
 - Odoo 17.0: screens of other PNS modules reach the server again; the chat could not open a session.

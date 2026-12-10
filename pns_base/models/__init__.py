@@ -4,6 +4,7 @@
 """Load pns_base models (view patch, Apps index, operation wizards)."""
 
 from . import ir_attachment
+from . import ir_cron
 from . import ir_module_module
 from . import ir_ui_view_patch
 from . import ir_groups_patch

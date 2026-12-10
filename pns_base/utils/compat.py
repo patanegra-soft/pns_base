@@ -83,6 +83,18 @@ def invalidate_recordset_fields(recordset, field_names):
     else:
         recordset.invalidate_cache(field_names)
 
+def check_access(records, operation):
+    """Raise AccessError unless the caller may ``operation`` on ``records``.
+
+    Odoo 18 joined the two checks into one method; before that there are two.
+    """
+    joined = getattr(records, 'check_access', None)
+    if joined is not None:
+        joined(operation)
+        return
+    records.check_access_rights(operation)
+    records.check_access_rule(operation)
+
 
 def user_has_group(user, group):
     """True if the user has the group (direct or implied)."""

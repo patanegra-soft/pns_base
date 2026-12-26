@@ -650,3 +650,9 @@ msgid ""
 msgstr ""
 "<strong>No se ha escrito nada.</strong>\n"
 "                    Confirma para aplicar la subida."
+
+#. module: pns_base
+#. openerp-web
+#: code:addons/pns_base/static/src/js/pns_tools_v14.js:0
+msgid "Tools"
+msgstr "Herramientas"

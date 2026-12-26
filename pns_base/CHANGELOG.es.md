@@ -2,6 +2,13 @@
 
 Qué cambia para quien usa este módulo, una sección por versión publicada, la más reciente primero. El encabezado es la etiqueta de git. Traducción de `CHANGELOG.md`; si difieren, manda el inglés.
 
+## owl1-1.2.77_owl2-1.2.96_owl3-1.2.96 (2026-12-26)
+
+- Odoo 16 y posteriores: lo mismo, en el engranaje. Cada módulo dice dónde va Herramientas y qué abre (`addTools`); pns_base pinta la entrada. También puede esconderla a quien no es de ciertos grupos.
+- Odoo 16 y posteriores: un solo botón de copiar para campos (`PnsCopyField`). Cada módulo pone su aspecto y, si quiere, sus palabras para «Copiado».
+- Odoo 14 y 15: un solo botón Herramientas para todos los módulos PNS. Cada módulo dice en qué lista, ficha o kanban va y qué abre; pns_base lo pinta y lo pone en su sitio (en una ficha, junto a Editar y Crear). Odoo 16 y posteriores usan el engranaje, como antes.
+- Odoo 16: las fichas tienen el mismo botón de engranaje que las listas, con las herramientas que otros módulos registran para fichas. En Odoo 17 y posteriores las muestra el engranaje de Odoo, como antes.
+
 ## owl1-1.2.76_owl2-1.2.94_owl3-1.2.94 (2026-12-10)
 
 - Odoo 14 a 16: las acciones planificadas de los módulos PNS siguen repitiéndose, como en Odoo 17 y posteriores. Antes, una escrita sin número de ejecuciones se ejecutaba una vez y se apagaba sola. Al actualizar el módulo se vuelven a encender.

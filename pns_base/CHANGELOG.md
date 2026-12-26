@@ -2,6 +2,13 @@
 
 What changes for people who use this module, one section per published version, newest first. The heading is the git tag.
 
+## owl1-1.2.77_owl2-1.2.96_owl3-1.2.96 (2026-12-26)
+
+- Odoo 16 and later: the same, in the gear. A module says where Tools shows and what it opens (`addTools`); pns_base draws the entry. It can also hide it from people outside some groups.
+- Odoo 16 and later: one copy button for fields (`PnsCopyField`). A module gives its own look and, if it wants, its own words for "Copied".
+- Odoo 14 and 15: one Tools button for every PNS module. A module says which list, form or kanban wants it and what it opens; pns_base draws it and puts it in its place (on a form, beside Edit and Create). Odoo 16 and later use the gear, as before.
+- Odoo 16: forms get the same gear button as lists, with the tools other modules register for forms. On Odoo 17 and later Odoo's own gear shows them, as before.
+
 ## owl1-1.2.76_owl2-1.2.94_owl3-1.2.94 (2026-12-10)
 
 - Odoo 14 to 16: scheduled actions of PNS modules keep repeating, as on Odoo 17 and later. Before, one written without a run count ran once and switched itself off. Updating the module turns those back on.

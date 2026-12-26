@@ -16,4 +16,10 @@
             <PnsListGear/>
         </xpath>
     </t>
+
+    <t t-inherit="web.FormView.Buttons" t-inherit-mode="extension" owl="1">
+        <xpath expr="." position="inside">
+            <PnsListGear/>
+        </xpath>
+    </t>
 </templates>

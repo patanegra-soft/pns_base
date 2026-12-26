@@ -5,7 +5,7 @@
 
 {
     'name': 'PNS Base',
-    'version': '17.0.1.2.94',
+    'version': '17.0.1.2.96',
     'images': ['static/description/banner_store.png'],
     'category': 'Technical',
     'summary': 'PNS ecosystem base layer: single-branch view compatibility and cross-version Odoo utilities (14.0 and later)',
@@ -81,6 +81,8 @@
             'pns_base/static/src/xml/pns_row_link.xml',
             'pns_base/static/src/js/pns_list_gear.js',
             'pns_base/static/src/xml/pns_list_gear.xml',
+            'pns_base/static/src/js/pns_tools.js',
+            'pns_base/static/src/js/pns_copy_field.js',
             'pns_base/static/src/js/pns_progress_dialog.js',
             'pns_base/static/src/xml/pns_progress_dialog.xml',
         ],

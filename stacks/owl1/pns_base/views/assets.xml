@@ -13,6 +13,7 @@
             <script type="text/javascript" src="/pns_base/static/src/js/pns_invalid_fields_dedupe.js"/>
             <script type="text/javascript" src="/pns_base/static/src/js/pns_row_link_v14.js"/>
             <script type="text/javascript" src="/pns_base/static/src/js/pns_progress_dialog_v14.js"/>
+            <script type="text/javascript" src="/pns_base/static/src/js/pns_tools_v14.js"/>
         </xpath>
     </template>
 </odoo>

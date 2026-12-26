@@ -8,7 +8,7 @@
 
 {
     'name': 'PNS Base',
-    'version': '1.2.76',
+    'version': '1.2.77',
     'category': 'Technical',
     'summary': 'PNS ecosystem base layer: single-branch view compatibility and cross-version Odoo utilities (14.0 and later)',
     'description': """
@@ -69,6 +69,7 @@
             'pns_base/static/src/js/pns_invalid_fields_dedupe.js',
             'pns_base/static/src/js/pns_row_link_v14.js',
             'pns_base/static/src/js/pns_progress_dialog_v14.js',
+            'pns_base/static/src/js/pns_tools_v14.js',
         ],
         'web.assets_qweb': [
             'pns_base/static/src/xml/pns_progress_dialog.xml',

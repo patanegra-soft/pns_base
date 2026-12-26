@@ -696,3 +696,21 @@ msgid ""
 msgstr ""
 "<strong>No se ha escrito nada.</strong>\n"
 "                    Confirma para aplicar la subida."
+
+#. module: pns_base
+#. odoo-javascript
+#: code:addons/pns_base/static/src/js/pns_copy_field.js:0
+msgid "Copied"
+msgstr "Copiado"
+
+#. module: pns_base
+#. odoo-javascript
+#: code:addons/pns_base/static/src/js/pns_copy_field.js:0
+msgid "Could not copy"
+msgstr "No se pudo copiar"
+
+#. module: pns_base
+#. odoo-javascript
+#: code:addons/pns_base/static/src/js/pns_tools.js:0
+msgid "Tools"
+msgstr "Herramientas"

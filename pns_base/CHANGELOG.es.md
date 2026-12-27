@@ -2,6 +2,10 @@
 
 Qué cambia para quien usa este módulo, una sección por versión publicada, la más reciente primero. El encabezado es la etiqueta de git. Traducción de `CHANGELOG.md`; si difieren, manda el inglés.
 
+## owl1-1.2.78_owl2-1.2.97_owl3-1.2.97 (2026-12-27)
+
+- Odoo 19 y posteriores: los trabajos con progreso de otros módulos PNS vuelven a correr en línea dentro de los tests. Odoo 19 ya no marca el hilo del test, así que el trabajo confirmaba el cursor del test y el test fallaba.
+
 ## owl1-1.2.77_owl2-1.2.96_owl3-1.2.96 (2026-12-26)
 
 - Odoo 16 y posteriores: lo mismo, en el engranaje. Cada módulo dice dónde va Herramientas y qué abre (`addTools`); pns_base pinta la entrada. También puede esconderla a quien no es de ciertos grupos.

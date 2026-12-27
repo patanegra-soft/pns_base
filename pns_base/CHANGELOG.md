@@ -2,6 +2,10 @@
 
 What changes for people who use this module, one section per published version, newest first. The heading is the git tag.
 
+## owl1-1.2.78_owl2-1.2.97_owl3-1.2.97 (2026-12-27)
+
+- Odoo 19 and later: progress jobs of other PNS modules run inline inside tests again. Odoo 19 no longer marks the test thread, so a job committed the test cursor and the test failed.
+
 ## owl1-1.2.77_owl2-1.2.96_owl3-1.2.96 (2026-12-26)
 
 - Odoo 16 and later: the same, in the gear. A module says where Tools shows and what it opens (`addTools`); pns_base draws the entry. It can also hide it from people outside some groups.

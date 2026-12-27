@@ -29,6 +29,10 @@ def registry_of(dbname):
 def is_test_mode(env):
     if getattr(threading.current_thread(), 'testing', False):
         return True
+    # Odoo 19 drops the thread flag; the test loader sets this one.
+    from odoo.modules import module as odoo_module
+    if getattr(odoo_module, 'current_test', None):
+        return True
     fn = getattr(env.registry, 'in_test_mode', None)
     if callable(fn):
         try:

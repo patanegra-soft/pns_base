@@ -77,7 +77,9 @@ jobs:
 
       - name: Chrome for the browser tests
         run: |
-          # Odoo only runs a module's JavaScript in a browser. Before 16 the
+          # Odoo only runs a module's JavaScript in a browser, and it drives
+          # that browser with websocket-client (python3-websocket): without
+          # either of them it skips the test and stays green. Before 16 the
           # image is too old for the current Chrome: those tests are skipped.
           if ! grep -rqsE 'browser_js|start_tour' "/tmp/addons/$MODULE/tests"; then
             echo "No browser tests."
@@ -90,16 +92,17 @@ jobs:
           fi
           curl -fsSLo /tmp/chrome.deb https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb
           apt-get update -qq
-          if ! apt-get install -y -qq /tmp/chrome.deb >/dev/null; then
+          if ! apt-get install -y -qq /tmp/chrome.deb python3-websocket >/dev/null; then
             # A Debian release out of support leaves the mirrors (its lists may
             # stay, its packages do not) and lives on in archive.debian.org.
             echo "::notice::Odoo ${series}: Debian packages from archive.debian.org"
             sed -i -E 's#https?://(deb|security)\.debian\.org/#http://archive.debian.org/#g' \
               $(grep -rlsE '(deb|security)\.debian\.org' /etc/apt/sources.list /etc/apt/sources.list.d)
             apt-get -o Acquire::Check-Valid-Until=false update -qq
-            apt-get install -y -qq /tmp/chrome.deb >/dev/null
+            apt-get install -y -qq /tmp/chrome.deb python3-websocket >/dev/null
           fi
           google-chrome --version
+          python3 -c 'import websocket; print("websocket-client", websocket.__version__)'
 
       - name: Dependencies missing from a clean Odoo
         run: |
@@ -172,8 +175,8 @@ jobs:
             exit 1
           fi
           series="${{ matrix.series }}"
-          if [ "${series%%.*}" -ge 16 ] && grep -qi 'chrome browser not found' /tmp/odoo.log; then
-            echo "::error::Odoo ${series}: Chrome was installed but the browser tests were skipped"
+          if [ "${series%%.*}" -ge 16 ] && grep -qiE 'skipped .* : .*(chrome|websocket-client)' /tmp/odoo.log; then
+            echo "::error::Odoo ${series}: the browser tests were skipped (no Chrome, no websocket-client or no connection between them)"
             exit 1
           fi
           echo "::notice::Odoo ${{ matrix.series }}: ${MODULE} installed, ${ran} Odoo tests passed"

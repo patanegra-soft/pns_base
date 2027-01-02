@@ -2,6 +2,10 @@
 
 What changes for people who use this module, one section per published version, newest first. The heading is the git tag.
 
+## owl1-1.2.79_owl2-1.2.98_owl3-1.2.98 (2027-01-02)
+
+- Nothing changes on screen. The test that opens Odoo in a browser also runs on Odoo 14 to 17 databases whose administrator password is not "admin", and on Odoo 16 with a current Chrome.
+
 ## owl1-1.2.78_owl2-1.2.97_owl3-1.2.97 (2026-12-27)
 
 - Odoo 19 and later: progress jobs of other PNS modules run inline inside tests again. Odoo 19 no longer marks the test thread, so a job committed the test cursor and the test failed.
